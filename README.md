@@ -1,6 +1,8 @@
 # Cars and Planes + Moon Mission
 
-**AI disclosure:** the code and project files were written by Claude (an AI). I chose the features, built the mods and tested them.
+## AI disclosure:
+
+The code and project files were written by Claude (an AI). Claude and the developer chose the features, built the mods and tested them.
 
 ## Cars and Planes (1.0.0)
 8 cars and 10 planes, craftable, with a speedometer.
