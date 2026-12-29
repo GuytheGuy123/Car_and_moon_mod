@@ -1,7 +1,5 @@
 # Cars and Planes + Moon Mission
 
-Two Fabric mods for Minecraft 26.4.1. Downloads are under **Releases**.
-
 **AI disclosure:** the code and project files were written by Claude (an AI). I chose the features, built the mods and tested them.
 
 ## Cars and Planes (1.3.0)
