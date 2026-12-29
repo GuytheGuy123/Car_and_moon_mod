@@ -2,11 +2,11 @@
 
 **AI disclosure:** the code and project files were written by Claude (an AI). I chose the features, built the mods and tested them.
 
-## Cars and Planes (1.3.0)
+## Cars and Planes (1.0.0)
 8 cars and 10 planes, craftable, with a speedometer.
 W/S speed, A/D steer. Planes: Space climbs, Shift descends. Shift gets you out when stopped on the ground.
 
-## Moon Mission (1.4.0)
+## Moon Mission (1.0.0)
 A Moon dimension with low gravity, a rocket, a telescope, spacesuit and oxygen tanks, moon ore, lunar tools and armour.
 Right-click the rocket to board, Space to launch.
 
