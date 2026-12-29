@@ -8,7 +8,7 @@ The code and project files were written by Claude (an AI). Claude and the develo
 8 cars and 10 planes, craftable, with a speedometer.
 W/S speed, A/D steer. Planes: Space climbs, Shift descends. Shift gets you out when stopped on the ground.
 
-## Moon Mission (1.0.0)
+## The Moon (Moon Mission) (1.0.0)
 A Moon dimension with low gravity, a rocket, a telescope, spacesuit and oxygen tanks, moon ore, lunar tools and armour.
 Right-click the rocket to board, Space to launch.
 
