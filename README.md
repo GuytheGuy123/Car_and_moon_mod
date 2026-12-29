@@ -11,7 +11,7 @@ A Moon dimension with low gravity, a rocket, a telescope, spacesuit and oxygen t
 Right-click the rocket to board, Space to launch.
 
 ## Install
-To download, click a `.jar` file below, then **Download raw file**.
+To download, click a `.jar` file, then **Download raw file**.
 Fabric Loader 0.20.1+, Fabric API 0.170.1+26.4.1 or newer. Put the jars in `mods`.
 
 ## Status
