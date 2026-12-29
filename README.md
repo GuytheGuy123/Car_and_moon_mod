@@ -20,6 +20,5 @@ Fabric Loader 0.20.1+, Fabric API 0.170.1+26.4.1 or newer. Put the jars in `mods
 Early versions. Both compile; not every feature has been tested in game. Back up your worlds.
 
 ## License
-No license. All rights reserved for any part I hold rights to.
-Some textures are recoloured from Minecraft's and belong to Mojang.
+No license. Some textures are recoloured from Minecraft's and belong to Mojang.
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
